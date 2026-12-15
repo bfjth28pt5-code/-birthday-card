@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Birthday Card</title>
+
+<style>
+
+body {
+    background: linear-gradient(to left, red, white);
+    color: gold;
+    text-align: center;
+}
+
+h1 {
+    font-size: 50px;
+    border: 8px solid pink;
+    border-radius: 100px;
+    padding: 25px;
+    margin: 40px;
+    background: linear-gradient(to right, red, white);
+    color: white;
+    font-family: Courier New;
+    text-shadow: 2px 2px 0px black;
+    -webkit-text-stroke: 2px black;
+}
+
+p {
+    font-size: 30px;
+    background: linear-gradient(to right, red, black);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+h2 {
+    font-size: 45px;
+    -webkit-text-stroke: 2px gold;
+}
+
+h3 {
+    font-size: 35px;
+    border: 8px solid gold;
+    border-radius: 20px;
+    padding: 5px;
+    -webkit-text-stroke: 1px black;
+    color: white;
+    background: linear-gradient(to right, red, gold);
+    box-shadow: 10px 10px 10px black;
+}
+
+#opening {
+    cursor: pointer;
+    transition: transform 0.8s ease;
+}
+
+#opening:hover {
+    transform: scale(1.1);
+}
+
+#opening:active {
+    transform: scale(0.8);
+}
+
+#msg {
+    opacity: 0;
+    transition: opacity 3s ease;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Hαρρყ Bιɾƚԋԃαყ daddy</h1>
+
+<p>
+𝓗𝓪𝓿𝓮 𝓪 𝓰𝓸𝓸𝓭 𝓭𝓪𝔂
+and
+𝓗𝓮𝓪𝓵𝓽𝓱𝔂 𝓫𝓸𝓭𝔂
+</p>
+
+<h2>快D許個願! 🎂😘</h2>
+
+<div id="opening">
+    <h3>Tαρ Tσ Oρҽɳ📨</h3>
+</div>
+
+<p id="msg">
+surprise! Happy Birthday
+生日快樂啊
+祝你
+萬事如意、心想事成、吉祥如意、事事順利
+一帆風順、大吉大利、吉星高照、福星高照
+喜氣洋洋、五福臨門、百事大吉、萬象更新
+三陽開泰、紫氣東來、竹報平安、四季平安
+步步高升、飛黃騰達、青雲直上、官運亨通
+前程似錦、錦繡前程、鵬程萬里、大展鴻圖
+馬到功成、旗開得勝、功成名就、事業有成
+平步青雲、得心應手、如魚得水、蒸蒸日上
+恭喜發財、財源廣進、財源滾滾、招財進寶
+生意興隆、客似雲來、日進斗金、一本萬利
+金玉滿堂、富貴榮華、年年有餘、開張大吉
+貨如輪轉、財運亨通、盆滿缽滿、多財善賈
+身體健康、龍馬精神、神采奕奕、生龍活虎
+福如東海、壽比南山、福壽雙全、福壽安康
+延年益壽、長命百歲、松鶴延年、老當益壯
+康強逢吉、身心康泰、早日康復、藥到病除
+</p>
+
+<script>
+let opening = document.getElementById("opening");
+let message = document.getElementById("msg");
+
+opening.addEventListener("click", function() {
+    message.style.opacity = "1";
+});
+</script>
+
+</body>
+</html>
